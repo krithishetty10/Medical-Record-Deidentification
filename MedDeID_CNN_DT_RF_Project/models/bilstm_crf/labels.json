@@ -1,0 +1,21 @@
+[
+  "O",
+  "B-PATIENT",
+  "I-PATIENT",
+  "B-AGE",
+  "I-AGE",
+  "B-DATE",
+  "I-DATE",
+  "B-PHONE",
+  "I-PHONE",
+  "B-EMAIL",
+  "I-EMAIL",
+  "B-ID",
+  "I-ID",
+  "B-LOCATION",
+  "I-LOCATION",
+  "B-HOSPITAL",
+  "I-HOSPITAL",
+  "B-DOCTOR",
+  "I-DOCTOR"
+]

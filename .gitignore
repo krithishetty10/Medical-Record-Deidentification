@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+.DS_Store
+
+*.zip
+MedDeID_CNN_DT_RF_Project/models/bioclinicalbert/pytorch_model.bin
